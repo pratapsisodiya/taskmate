@@ -1,5 +1,6 @@
 # TaskMate - Flutter Task Manager App
 
+
 A simple Flutter mobile application built as an internship assignment to manage tasks with Firebase Authentication, Cloud Firestore, and a REST API integration.
 
 ## Features
